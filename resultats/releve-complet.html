@@ -1,0 +1,232 @@
+<html>
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   
+      <meta charset="UTF-8">
+      <title>Relev&eacute; bancaire</title><style>
+                * {
+                    box-sizing: border-box;
+                }
+
+                body {
+                    font-family: Arial, sans-serif;
+                    background: #f3f3ee;
+                    margin: 0;
+                    padding: 25px;
+                    color: #343a35;
+                }
+
+                .container {
+                    max-width: 1100px;
+                    margin: auto;
+                }
+
+                h1 {
+                    text-align: center;
+                    color: #35483d;
+                    font-size: 27px;
+                    margin-bottom: 7px;
+                }
+
+                .subtitle {
+                    text-align: center;
+                    color: #858a7e;
+                    font-size: 13px;
+                    margin-bottom: 24px;
+                }
+
+                .account {
+                    background: white;
+                    border: 1px solid #dfe2d8;
+                    border-radius: 7px;
+                    padding: 17px;
+                    margin-bottom: 18px;
+                    line-height: 1.9;
+                    font-size: 13px;
+                }
+
+                .account strong {
+                    color: #405848;
+                }
+
+                .stats {
+                    display: grid;
+                    grid-template-columns: repeat(3, 1fr);
+                    gap: 12px;
+                    margin-bottom: 20px;
+                }
+
+                .stat {
+                    background: white;
+                    border: 1px solid #dfe2d8;
+                    border-radius: 7px;
+                    padding: 15px;
+                    text-align: center;
+                }
+
+                .label {
+                    display: block;
+                    color: #858a7e;
+                    font-size: 11px;
+                    margin-bottom: 7px;
+                }
+
+                .value {
+                    font-size: 21px;
+                    font-weight: bold;
+                }
+
+                .total-operations {
+                    color: #405848;
+                }
+
+                .credit-value {
+                    color: #426b47;
+                }
+
+                .debit-value {
+                    color: #a05d3f;
+                }
+
+                .table-box {
+                    background: white;
+                    padding: 15px;
+                    border: 1px solid #dfe2d8;
+                    border-radius: 7px;
+                }
+
+                h2 {
+                    color: #405848;
+                    font-size: 16px;
+                    margin: 3px 0 13px;
+                }
+
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                }
+
+                th {
+                    background: #455449;
+                    color: white;
+                    padding: 13px 9px;
+                    font-size: 12px;
+                }
+
+                td {
+                    padding: 12px 9px;
+                    text-align: center;
+                    font-size: 12px;
+                    border-bottom: 1px solid #e9eae4;
+                }
+
+                tr:nth-child(even) {
+                    background: #f6f6f1;
+                }
+
+                .credit {
+                    color: #426b47;
+                    background: #e7f0e6;
+                    padding: 5px 9px;
+                    border-radius: 4px;
+                    font-weight: bold;
+                }
+
+                .debit {
+                    color: #a05d3f;
+                    background: #f8e9df;
+                    padding: 5px 9px;
+                    border-radius: 4px;
+                    font-weight: bold;
+                }
+
+                .amount {
+                    font-weight: bold;
+                }
+
+                .footer {
+                    text-align: center;
+                    color: #858a7e;
+                    margin-top: 18px;
+                    font-size: 11px;
+                }
+
+                @media (max-width: 650px) {
+                    body {
+                        padding: 12px;
+                    }
+
+                    th, td {
+                        padding: 9px 5px;
+                        font-size: 10px;
+                    }
+                }
+            </style></head>
+   <body>
+      <div class="container">
+         <h1>Relev&eacute; bancaire</h1>
+         <p class="subtitle">
+            Historique des op&eacute;rations du compte
+            
+         </p>
+         <div class="account"><strong>RIB :</strong>011112222333344445555666<br><strong>Date du relev&eacute; :</strong>2021-11-10<br><strong>P&eacute;riode :</strong>
+            Du
+            2021-01-01
+            au
+            2021-01-30<br><strong>Solde du compte :</strong>14,500.00
+         </div>
+         <div class="stats">
+            <div class="stat"><span class="label">Nombre d'op&eacute;rations</span><span class="value total-operations">4</span></div>
+            <div class="stat"><span class="label">Total des cr&eacute;dits</span><span class="value credit-value">79,000.00</span></div>
+            <div class="stat"><span class="label">Total des d&eacute;bits</span><span class="value debit-value">3,520.00</span></div>
+         </div>
+         <div class="table-box">
+            <h2>D&eacute;tail des op&eacute;rations bancaires</h2>
+            <table>
+               <tr>
+                  <th>Date</th>
+                  <th>Type</th>
+                  <th>Description</th>
+                  <th>Montant</th>
+               </tr>
+               <tr>
+                  <td>2021-01-01</td>
+                  <td><span class="credit">
+                        CR&Eacute;DIT
+                        </span></td>
+                  <td>Vers Espece</td>
+                  <td class="amount">9,000.00</td>
+               </tr>
+               <tr>
+                  <td>2021-01-11</td>
+                  <td><span class="debit">
+                        D&Eacute;BIT
+                        </span></td>
+                  <td>Cheque Guichet</td>
+                  <td class="amount">3,400.00</td>
+               </tr>
+               <tr>
+                  <td>2021-01-15</td>
+                  <td><span class="debit">
+                        D&Eacute;BIT
+                        </span></td>
+                  <td>Prelevement Assurance</td>
+                  <td class="amount">120.00</td>
+               </tr>
+               <tr>
+                  <td>2021-01-25</td>
+                  <td><span class="credit">
+                        CR&Eacute;DIT
+                        </span></td>
+                  <td>Virement</td>
+                  <td class="amount">70,000.00</td>
+               </tr>
+            </table>
+         </div>
+         <div class="footer">
+            Relev&eacute; bancaire &#8211; Synth&egrave;se des op&eacute;rations du compte
+            
+         </div>
+      </div>
+   </body>
+</html>

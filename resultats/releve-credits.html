@@ -1,0 +1,193 @@
+<html>
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   
+      <meta charset="UTF-8">
+      <title>Op&eacute;rations de cr&eacute;dit</title><style>
+                    * {
+                    box-sizing: border-box;
+                    }
+                    
+                    body {
+                    font-family: Arial, sans-serif;
+                    background: #f3f3ee;
+                    margin: 0;
+                    padding: 30px;
+                    color: #343a35;
+                    }
+                    
+                    .container {
+                    max-width: 950px;
+                    margin: auto;
+                    }
+                    
+                    h1 {
+                    text-align: center;
+                    color: #35483d;
+                    font-size: 27px;
+                    margin-bottom: 7px;
+                    }
+                    
+                    .subtitle {
+                    text-align: center;
+                    color: #858a7e;
+                    font-size: 13px;
+                    margin-bottom: 25px;
+                    }
+                    
+                    .account {
+                    background: white;
+                    border: 1px solid #dfe2d8;
+                    border-radius: 7px;
+                    padding: 18px;
+                    margin-bottom: 20px;
+                    line-height: 2;
+                    font-size: 13px;
+                    }
+                    
+                    .account strong {
+                    color: #405848;
+                    }
+                    
+                    .summary {
+                    display: grid;
+                    grid-template-columns: repeat(2, 1fr);
+                    gap: 14px;
+                    margin-bottom: 20px;
+                    }
+                    
+                    .stat {
+                    background: white;
+                    border: 1px solid #dfe2d8;
+                    border-radius: 7px;
+                    padding: 18px;
+                    text-align: center;
+                    }
+                    
+                    .label {
+                    display: block;
+                    color: #858a7e;
+                    font-size: 12px;
+                    margin-bottom: 9px;
+                    }
+                    
+                    .value {
+                    font-size: 24px;
+                    font-weight: bold;
+                    color: #426b47;
+                    }
+                    
+                    .table-box {
+                    background: white;
+                    border: 1px solid #dfe2d8;
+                    border-radius: 7px;
+                    padding: 18px;
+                    }
+                    
+                    h2 {
+                    color: #405848;
+                    font-size: 16px;
+                    margin: 3px 0 16px;
+                    }
+                    
+                    table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    }
+                    
+                    th {
+                    background: #455449;
+                    color: white;
+                    padding: 14px 10px;
+                    font-size: 12px;
+                    }
+                    
+                    td {
+                    padding: 14px 10px;
+                    text-align: center;
+                    font-size: 13px;
+                    border-bottom: 1px solid #e9eae4;
+                    }
+                    
+                    tr:nth-child(even) {
+                    background: #f6f6f1;
+                    }
+                    
+                    .credit {
+                    color: #426b47;
+                    background: #e7f0e6;
+                    padding: 6px 11px;
+                    border-radius: 4px;
+                    font-weight: bold;
+                    }
+                    
+                    .amount {
+                    color: #426b47;
+                    font-weight: bold;
+                    }
+                    
+                    .footer {
+                    text-align: center;
+                    color: #858a7e;
+                    margin-top: 22px;
+                    padding-top: 14px;
+                    border-top: 1px solid #dfe2d8;
+                    font-size: 11px;
+                    }
+                    
+                </style></head>
+   <body>
+      <div class="container">
+         <h1>Op&eacute;rations de cr&eacute;dit</h1>
+         <p class="subtitle">
+            Historique des montants cr&eacute;dit&eacute;s sur le compte bancaire
+            
+         </p>
+         <div class="account"><strong>RIB :</strong>011112222333344445555666<br><strong>Date du relev&eacute; :</strong>2021-11-10<br><strong>P&eacute;riode :</strong>
+            Du
+            2021-01-01
+            au
+            2021-01-30<br><strong>Solde du compte :</strong>14,500.00
+         </div>
+         <div class="summary">
+            <div class="stat"><span class="label">
+                  Nombre d'op&eacute;rations de cr&eacute;dit
+                  </span><span class="value">2</span></div>
+            <div class="stat"><span class="label">
+                  Total des cr&eacute;dits
+                  </span><span class="value">79,000.00</span></div>
+         </div>
+         <div class="table-box">
+            <h2>Historique des op&eacute;rations de cr&eacute;dit</h2>
+            <table>
+               <tr>
+                  <th>Date</th>
+                  <th>Type</th>
+                  <th>Description</th>
+                  <th>Montant</th>
+               </tr>
+               <tr>
+                  <td>2021-01-01</td>
+                  <td><span class="credit">
+                        CR&Eacute;DIT
+                        </span></td>
+                  <td>Vers Espece</td>
+                  <td class="amount">9,000.00</td>
+               </tr>
+               <tr>
+                  <td>2021-01-25</td>
+                  <td><span class="credit">
+                        CR&Eacute;DIT
+                        </span></td>
+                  <td>Virement</td>
+                  <td class="amount">70,000.00</td>
+               </tr>
+            </table>
+         </div>
+         <div class="footer">
+            Relev&eacute; bancaire &#8211; Historique des cr&eacute;dits
+            
+         </div>
+      </div>
+   </body>
+</html>
